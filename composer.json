@@ -1,0 +1,7 @@
+{
+    "name": "moodlicious/moodle-dataformat_jsonl",
+    "description": "A Moodle data format plugin that exports data in JSON Lines (JSONL) format.",
+    "type": "moodle-dataformat",
+    "license": "GPL-3.0-or-later",
+    "require": {}
+}
