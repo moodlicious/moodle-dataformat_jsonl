@@ -1,8 +1,5 @@
 # dataformat_jsonl
 
-A Moodle data format plugin that exports data in JSON Lines (JSONL) format.
+Export Moodle reports as JSON Lines files (.jsonl).
 
-## Description
-
-This plugin allows Moodle to export data in [JSON Lines](https://jsonlines.org/) format (.jsonl files).
-Each line is a valid JSON value, making it ideal for streaming and processing large datasets.
+See [docs/index.md](docs/index.md) for full documentation.
